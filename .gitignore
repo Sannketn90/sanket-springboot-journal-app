@@ -39,3 +39,6 @@ build/
 # Log files
 logs/
 *.log
+
+# Generated text-to-speech output
+output_*.mp3
